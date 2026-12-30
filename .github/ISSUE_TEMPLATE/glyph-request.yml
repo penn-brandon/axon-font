@@ -1,0 +1,33 @@
+name: Glyph request
+description: Ask for a new character, ligature, or icon.
+labels: [enhancement, needs-triage]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Character
+        - Ligature
+        - Icon
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you need
+      description: The character or code point, the typed sequence and its result, or the icon and a name for it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Where you would use it
+      description: Axon stays small, so every glyph needs a reason.
+    validations:
+      required: true
+  - type: textarea
+    id: sketch
+    attributes:
+      label: Sketch or reference
+      description: Optional. A drawing, or stroke text in the format described in docs/design.md.

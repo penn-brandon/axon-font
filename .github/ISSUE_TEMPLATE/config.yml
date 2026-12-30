@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/penn-brandon/axon-font/security/advisories/new
+    about: Report a vulnerability privately. Please don't open a public issue.
+  - name: How to use Axon
+    url: https://github.com/penn-brandon/axon-font/blob/main/docs/usage.md
+    about: Web and desktop usage, icons, and ligatures.

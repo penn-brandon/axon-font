@@ -1,0 +1,17 @@
+# local environments
+.venv/
+.deps/
+__pycache__/
+*.pyc
+
+# build output: the fonts are published as release assets
+dist/
+
+# scratch
+tmp/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
